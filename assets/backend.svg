@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="name">
+  <title id="name">Артём Симонян · Backend Developer / Python + Java</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="300" rx="26"/></clipPath>
+    <linearGradient id="navy" x2="1" y2=".43">
+      <stop stop-color="#101829"/>
+      <stop offset=".73" stop-color="#122344"/>
+      <stop offset="1" stop-color="#0b1329"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#70e4ed" stop-opacity=".41"/>
+      <stop offset="1" stop-color="#3d92cf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm">
+      <stop stop-color="#ffbb6c" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#ff9151" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen">
+      <stop stop-color="#5abac9" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#c1fbff"/>
+      <stop offset="1" stop-color="#5abac9" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" x2=".28" y1="0" y2="1">
+      <stop stop-color="#fcffff" stop-opacity=".7"/>
+      <stop offset=".22" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset=".75" stop-color="#000539" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#00062a" stop-opacity=".44"/>
+    </linearGradient>
+    <g id="chair">
+      <path d="M-21 7h42v8q-2 6-21 6t-21-6Z" fill="#060d1b" opacity=".8"/>
+      <rect x="-16" y="3" width="32" height="16" rx="3"/>
+      <rect x="-16" y="4" width="32" height="15" rx="3" fill="#091635" opacity=".56"/>
+      <path id="back" d="M-18 8v-15q0-9 9-10q9-1 18 0q9 1 9 10V8q0 6-6 6h-24q-6 0-6-6Z"/>
+      <use xlink:href="#back" fill="url(#gloss)"/>
+      <rect x="-22" y="-2" width="6" height="18" rx="3"/>
+      <rect x="16" y="-2" width="6" height="18" rx="3"/>
+      <g fill="url(#gloss)">
+        <rect x="-22" y="-2" width="6" height="18" rx="3"/>
+        <rect x="16" y="-2" width="6" height="18" rx="3"/>
+      </g>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="300" fill="url(#navy)"/>
+    <g transform="translate(957 0)">
+      <ellipse cx="0" cy="12" rx="380" ry="180" fill="url(#light)"/>
+      <path d="M-184 23 Q0 0 184 23" fill="none" stroke="url(#screen)" stroke-width="3"/>
+      <path d="M-184 17 Q0 -6 184 17" fill="none" stroke="url(#screen)" opacity=".34"/>
+      <g stroke="#7ab3de" fill="none" opacity=".22">
+        <path d="M-204 0L-363 300M-219 0L-384 300M204 0L363 300M219 0L384 300"/>
+        <path d="M-243 0L-416 300M243 0L416 300" stroke-dasharray="3 7"/>
+      </g>
+
+      <g fill="#2fb7be">
+        <use xlink:href="#chair" transform="translate(-149.8 41.8) rotate(12.2) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(-116.5 48.2) rotate(9.5) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(-83.2 53.0) rotate(6.8) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(-49.9 56.2) rotate(4.1) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(-16.6 57.8) rotate(1.4) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(16.6 57.8) rotate(-1.4) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(49.9 56.2) rotate(-4.1) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(83.2 53.0) rotate(-6.8) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(116.5 48.2) rotate(-9.5) scale(0.64)"/>
+        <use xlink:href="#chair" transform="translate(149.8 41.8) rotate(-12.2) scale(0.64)"/>
+      </g>
+      <g fill="#3bc9c9">
+        <use xlink:href="#chair" transform="translate(-173.2 72.3) rotate(12.2) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(-134.7 79.7) rotate(9.5) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(-96.2 85.2) rotate(6.8) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(-57.7 88.9) rotate(4.1) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(-19.2 90.8) rotate(1.4) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(19.2 90.8) rotate(-1.4) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(57.7 88.9) rotate(-4.1) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(96.2 85.2) rotate(-6.8) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(134.7 79.7) rotate(-9.5) scale(0.74)"/>
+        <use xlink:href="#chair" transform="translate(173.2 72.3) rotate(-12.2) scale(0.74)"/>
+      </g>
+      <g fill="#448ee6">
+        <use xlink:href="#chair" transform="translate(-201.2 108.2) rotate(12.2) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(-156.5 116.8) rotate(9.5) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(-111.8 123.3) rotate(6.8) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(-67.1 127.6) rotate(4.1) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(-22.4 129.7) rotate(1.4) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(22.4 129.7) rotate(-1.4) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(67.1 127.6) rotate(-4.1) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(111.8 123.3) rotate(-6.8) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(156.5 116.8) rotate(-9.5) scale(0.86)"/>
+        <use xlink:href="#chair" transform="translate(201.2 108.2) rotate(-12.2) scale(0.86)"/>
+      </g>
+      <g fill="#4371d9">
+        <ellipse cx="0" cy="177" rx="116" ry="68" fill="url(#warm)"/>
+        <use xlink:href="#chair" transform="translate(-234.0 151.7) rotate(12.2) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(-182.0 161.7) rotate(9.5) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(-130.0 169.2) rotate(6.8) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(-78.0 174.2) rotate(4.1) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(-26.0 176.7) rotate(1.4) scale(1)" fill="#ffcc5f"/>
+        <use xlink:href="#chair" transform="translate(26.0 176.7) rotate(-1.4) scale(1)" fill="#ffcc5f"/>
+        <use xlink:href="#chair" transform="translate(78.0 174.2) rotate(-4.1) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(130.0 169.2) rotate(-6.8) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(182.0 161.7) rotate(-9.5) scale(1)"/>
+        <use xlink:href="#chair" transform="translate(234.0 151.7) rotate(-12.2) scale(1)"/>
+      </g>
+      <g fill="#565dcf">
+        <use xlink:href="#chair" transform="translate(-269.1 202.9) rotate(12.2) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(-209.3 214.4) rotate(9.5) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(-149.5 223.0) rotate(6.8) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(-89.7 228.8) rotate(4.1) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(-29.9 231.6) rotate(1.4) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(29.9 231.6) rotate(-1.4) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(89.7 228.8) rotate(-4.1) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(149.5 223.0) rotate(-6.8) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(209.3 214.4) rotate(-9.5) scale(1.15)"/>
+        <use xlink:href="#chair" transform="translate(269.1 202.9) rotate(-12.2) scale(1.15)"/>
+      </g>
+      <g fill="#4649a2">
+        <use xlink:href="#chair" transform="translate(-308.9 261.6) rotate(12.2) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(-240.2 274.8) rotate(9.5) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(-171.6 284.7) rotate(6.8) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(-103.0 291.3) rotate(4.1) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(-34.3 294.6) rotate(1.4) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(34.3 294.6) rotate(-1.4) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(103.0 291.3) rotate(-4.1) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(171.6 284.7) rotate(-6.8) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(240.2 274.8) rotate(-9.5) scale(1.32)"/>
+        <use xlink:href="#chair" transform="translate(308.9 261.6) rotate(-12.2) scale(1.32)"/>
+      </g>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <text x="60" y="151" font-size="72" font-weight="700" letter-spacing="-2.5" fill="#f3f6ff">Артём Симонян</text>
+      <text x="64" y="205" font-size="29" fill="#a9c5e1">Backend Developer<tspan fill="#536e98" dx="17">/</tspan><tspan fill="#66dbd1" dx="17">Python + Java</tspan></text>
+    </g>
+  </g>
+</svg>

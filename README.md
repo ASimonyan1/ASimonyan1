@@ -1,83 +1,38 @@
-<img src="assets/profile-banner.svg" width="100%" alt="Artem Simonyan — Android, Java Backend, C++ Systems" />
+<a href="https://github.com/ASimonyan1/seatline"><img src="assets/backend.svg" width="100%" alt="Артём Симонян • Backend Developer • Python и Java"></a>
 
 <p align="center">
-  <a href="#проекты">Проекты</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ASimonyan1/studyflow-backend/blob/main/docs/DECISIONS.md">Архитектурные решения</a> &nbsp; · &nbsp;
-  <a href="mailto:artemsimonan81@gmail.com">Связаться</a>
+  <b>Открыт к работе и стажировкам</b> &nbsp; · &nbsp; Москва &nbsp; · &nbsp; РТУ МИРЭА, бакалавриат
+  <br>
+  <a href="https://t.me/arti_kx">Telegram @arti_kx</a> &nbsp; · &nbsp; <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
 </p>
 
-## Привет, я Артём
+Меня интересует, что происходит с данными, когда два человека одновременно меняют одну запись или клиент теряет ответ сервера. В учебных проектах воспроизвожу такие ситуации и проверяю поведение API интеграционными тестами.
 
-Развиваюсь в мобильной и серверной разработке. В проектах разбираю полный путь данных: от состояния Android-интерфейса и сетевых запросов до транзакций БД и конкурентной обработки заданий. Мне интересны корректность при сбоях, понятные контракты и тесты, которые проверяют поведение.
+## [Seatline](https://github.com/ASimonyan1/seatline) · Бронирование билетов
 
-**Открыт к стажировкам:** Android / Kotlin · Java backend · C++ backend.
+**Python · FastAPI · SQLAlchemy Async · PostgreSQL · Alembic · pytest · Docker Compose**
 
-## Проекты
+В демо можно переключаться между двумя зрителями и попробовать занять одно кресло. Бронь действует 90 секунд. Если часть группы уже занята, остальные места остаются свободными. Отдельный тест отправляет 12 одновременных запросов и проверяет, что выигрывает ровно один.
 
-### [Ledger C++ — API переводов и журнал проводок](https://github.com/ASimonyan1/ledger-cpp)
+<a href="https://github.com/ASimonyan1/seatline"><img width="100%" src="https://raw.githubusercontent.com/ASimonyan1/seatline/main/docs/seatline.png" alt="Seatline. Схема зала, переключатель зрителей и активная бронь двух мест"></a>
 
-<a href="https://github.com/ASimonyan1/ledger-cpp"><img src="assets/ledger-cpp.svg" alt="Ledger C++ — C++20 и PostgreSQL" width="100%" /></a>
+[Как запустить](https://github.com/ASimonyan1/seatline#попробовать-локально) · [Код транзакций](https://github.com/ASimonyan1/seatline/blob/main/seatline/reservations.py) · [Тесты на конкуренцию](https://github.com/ASimonyan1/seatline/blob/main/tests/test_holds.py) · [CI](https://github.com/ASimonyan1/seatline/actions)
 
-**C++20 · PostgreSQL · libpq · HTTP · Docker Compose.** Атомарные переводы, идемпотентные запросы, упорядоченные блокировки счетов и проводки в одной транзакции. Интеграционные тесты проверяют конкурентные списания и откат после ошибки БД.
+## [StudyFlow](https://github.com/ASimonyan1/studyflow-backend) · Планировщик учёбы
 
-[Код и запуск](https://github.com/ASimonyan1/ledger-cpp) · [Транзакции и компромиссы](https://github.com/ASimonyan1/ledger-cpp/blob/main/docs/DESIGN.md) · [CI](https://github.com/ASimonyan1/ledger-cpp/actions)
+**Java 21 · Spring Boot · Hibernate · PostgreSQL · Flyway · JUnit**
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ASimonyan1/studyflow-backend"><img src="assets/studyflow-backend.svg" alt="StudyFlow Backend — Java и PostgreSQL" width="100%" /></a>
-<b>StudyFlow Backend</b><br />
-Java 21 · Spring Boot · PostgreSQL · Hibernate<br /><br />
-REST API: идемпотентное создание, optimistic locking, атомарные пакеты и аудит. Интеграционные тесты на настоящем PostgreSQL.<br /><br />
-<a href="https://github.com/ASimonyan1/studyflow-backend">Код</a> · <a href="https://github.com/ASimonyan1/studyflow-backend/blob/main/docs/DECISIONS.md">Архитектура</a> · <a href="https://github.com/ASimonyan1/studyflow-backend/actions">CI</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ASimonyan1/leasequeue-cpp"><img src="assets/leasequeue-cpp.svg" alt="LeaseQueue — C++20 и конкурентная обработка" width="100%" /></a>
-<b>LeaseQueue</b><br />
-C++20 · STL · Threads · CMake<br /><br />
-HTTP-сервер очереди: аренда с token, retry, восстановление из журнала. Авторизация, конкурентные HTTP-тесты и Docker Compose.<br /><br />
-<a href="https://github.com/ASimonyan1/leasequeue-cpp">Код</a> · <a href="https://github.com/ASimonyan1/leasequeue-cpp/blob/main/docs/DESIGN.md">Дизайн</a> · <a href="https://github.com/ASimonyan1/leasequeue-cpp/actions">CI</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/ASimonyan1/studyflow-android"><img src="assets/studyflow-android.svg" alt="StudyFlow Android — Compose и Room" width="100%" /></a>
-<b>StudyFlow Android</b><br />
-Kotlin · Jetpack Compose · Room · Flow<br /><br />
-Учебный планировщик: предметы, дедлайны, фильтры и локальное хранение. Проверки базы и UI на эмуляторе.<br /><br />
-<a href="https://github.com/ASimonyan1/studyflow-android">Код и скриншоты</a> · <a href="https://github.com/ASimonyan1/studyflow-android/blob/main/docs/WALKTHROUGH.md">Разбор</a> · <a href="https://github.com/ASimonyan1/studyflow-android/actions">APK / CI</a>
-</td>
-<td valign="top">
-<a href="https://github.com/ASimonyan1/reposcout-android"><img src="assets/reposcout-android.svg" alt="RepoScout — Android и GitHub API" width="100%" /></a>
-<b>RepoScout</b><br />
-Kotlin · Retrofit · OkHttp · Room<br /><br />
-Поиск GitHub-проектов: пагинация, отмена устаревших запросов, кеш и избранное. HTTP-тесты через MockWebServer.<br /><br />
-<a href="https://github.com/ASimonyan1/reposcout-android">Код</a> · <a href="https://github.com/ASimonyan1/reposcout-android/blob/main/docs/TESTING.md">Проверки</a> · <a href="https://github.com/ASimonyan1/reposcout-android/actions">APK / CI</a>
-</td>
-</tr>
-</table>
+Что делать, если при пакетном обновлении одна задача уже изменена с другого устройства? Сервер проверяет версию каждой задачи и при конфликте откатывает весь пакет, включая журнал изменений. Повторный запрос после сетевого сбоя не создаёт дубликат.
 
-**[Algorithms Lab →](https://github.com/ASimonyan1/algorithms-lab)** — C++17, 15 алгоритмов и структур данных. Разбор сложности, граничные случаи, сравнение со STL и полным перебором; Linux/Windows, AddressSanitizer и UBSan.
+[REST API](https://github.com/ASimonyan1/studyflow-backend) · [Архитектурные решения](https://github.com/ASimonyan1/studyflow-backend/blob/main/docs/DECISIONS.md) · [CI](https://github.com/ASimonyan1/studyflow-backend/actions)
 
-Все проекты — учебная инженерная практика. README содержат команды запуска, тесты и границы реализации. StudyFlow Android пока работает локально; подключение к backend — отдельный следующий этап.
+Есть и [Android-версия](https://github.com/ASimonyan1/studyflow-android) на Kotlin, Jetpack Compose и Room. Сейчас она работает локально, без синхронизации с сервером.
 
-## Технологии в коде
+## Ещё несколько проектов
 
-| Направление | С чем работаю в проектах |
-|---|---|
-| **Android** | Kotlin, Compose, Material 3, ViewModel, Coroutines/Flow, Room, Retrofit |
-| **Java backend** | Java 21, Spring Boot, JPA/Hibernate, PostgreSQL, Flyway, HTTP/JSON |
-| **C++** | C++17/20, STL, RAII, потоки и mutex, CMake, алгоритмы и структуры данных |
-| **Проверки** | JUnit, Mockito, MockMvc, MockWebServer, Compose UI tests, sanitizers |
-| **Инструменты** | Git, Gradle, GitHub Actions, Docker Compose |
-
-Университетская база: ООП, алгоритмы и структуры данных, C++, Java и Python. В каждом направлении стремлюсь понимать не только успешный сценарий, но и поведение при ошибках и конкуренции.
-
----
-
-<p align="center">
-  <b>Обсудим проект или стажировку?</b><br />
-  <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a> &nbsp; · &nbsp;
-  <a href="https://t.me/arti_kx">Telegram @arti_kx</a><br />
-  <sub>Москва · РТУ МИРЭА · 2029</sub>
-</p>
+| Проект | Что можно проверить | Стек |
+| --- | --- | --- |
+| [Ledger](https://github.com/ASimonyan1/ledger-cpp) | Переводы между счетами, конкурентные списания и откат при ошибке БД | C++20, PostgreSQL, libpq |
+| [LeaseQueue](https://github.com/ASimonyan1/leasequeue-cpp) | Повторная выдача задач и защита от устаревших результатов | C++20, Threads, CMake |
+| [RepoScout](https://github.com/ASimonyan1/reposcout-android) | Поиск по GitHub, отмена запросов и локальный кеш | Kotlin, Retrofit, Room |
+| [Algorithms Lab](https://github.com/ASimonyan1/algorithms-lab) | Сравнение алгоритмов со STL и полным перебором | C++17, ASan, UBSan |
