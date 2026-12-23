@@ -32,6 +32,7 @@
 
 ## Как это работает
 
+- **[Dispatch](https://github.com/ASimonyan1/dispatch-django)** · Два мастера видят одну свободную заявку. [Код на Django](https://github.com/ASimonyan1/dispatch-django/blob/main/jobs/services.py) назначает одного исполнителя и записывает событие в той же транзакции. [Тест с двумя потоками](https://github.com/ASimonyan1/dispatch-django/blob/main/jobs/tests/test_edge_cases.py) проверяет и назначение, и журнал.
 - **[Stocktrail](https://github.com/ASimonyan1/stocktrail)** · В [демо на Go](https://github.com/ASimonyan1/stocktrail/blob/main/cmd/rush/main.go) 40 покупателей претендуют на 10 кепок. [Тесты с PostgreSQL](https://github.com/ASimonyan1/stocktrail/blob/main/internal/postgres/store_test.go) проверяют, что повторный запрос не спишет товар дважды.
 - **[Pulseboard](https://github.com/ASimonyan1/pulseboard)** · В [демо на Vue](https://asimonyan1.github.io/pulseboard/#/rules) можно снизить дневные лимиты у рекламных кампаний с дорогими конверсиями. [Тест Playwright](https://github.com/ASimonyan1/pulseboard/blob/main/e2e/dashboard.spec.js) проверяет, что после перезагрузки страницы изменения можно отменить.
 - **[Iris](https://github.com/ASimonyan1/iris)** · В [3D-демо](https://asimonyan1.github.io/iris/) можно включить свою музыку. Подсветка реагирует на громкость сразу, а скорость раскрытия лепестков ограничивает [контроллер на C++](https://github.com/ASimonyan1/iris/blob/main/core/iris.hpp). В браузере он работает через WebAssembly.
