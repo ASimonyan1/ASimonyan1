@@ -9,7 +9,7 @@
   <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
 </p>
 
-Делаю веб-приложения на **Vue и React**, пишу API на **Python и Java**. Для Android использую **Kotlin**, для iOS изучаю **Swift и Objective-C**. На **C++** моделирую движение и работаю с многопоточностью.
+Делаю веб-приложения на **Vue и React**, пишу API на **Go, Python и Java**. Для Android использую **Kotlin**, для iOS изучаю **Swift и Objective-C**. На **C++** моделирую движение и работаю с многопоточностью.
 
 <p align="center">
   <a href="https://asimonyan1.github.io/pulseboard/"><b>Демо&nbsp;Pulseboard</b></a> &nbsp;
@@ -32,6 +32,7 @@
 
 ## Как это работает
 
+- **[Stocktrail](https://github.com/ASimonyan1/stocktrail)** · В [демо на Go](https://github.com/ASimonyan1/stocktrail/blob/main/cmd/rush/main.go) 40 покупателей претендуют на 10 кепок. [Тесты с PostgreSQL](https://github.com/ASimonyan1/stocktrail/blob/main/internal/postgres/store_test.go) проверяют, что повторный запрос не спишет товар дважды.
 - **[Pulseboard](https://github.com/ASimonyan1/pulseboard)** · В [демо на Vue](https://asimonyan1.github.io/pulseboard/#/rules) можно снизить дневные лимиты у рекламных кампаний с дорогими конверсиями. [Тест Playwright](https://github.com/ASimonyan1/pulseboard/blob/main/e2e/dashboard.spec.js) проверяет, что после перезагрузки страницы изменения можно отменить.
 - **[Iris](https://github.com/ASimonyan1/iris)** · В [3D-демо](https://asimonyan1.github.io/iris/) можно включить свою музыку. Подсветка реагирует на громкость сразу, а скорость раскрытия лепестков ограничивает [контроллер на C++](https://github.com/ASimonyan1/iris/blob/main/core/iris.hpp). В браузере он работает через WebAssembly.
 - **[Cloudline](https://github.com/ASimonyan1/cloudline)** · Если изменить название города до загрузки результатов, [компонент поиска](https://github.com/ASimonyan1/cloudline/blob/main/src/Search.tsx) отменяет старый запрос. [Графиком прогноза](https://asimonyan1.github.io/cloudline/#demo) можно управлять с клавиатуры.
@@ -39,7 +40,6 @@
 - **[StudyFlow](https://github.com/ASimonyan1/studyflow-android)** · [Android-приложение](https://github.com/ASimonyan1/studyflow-android#приложение-в-работе) хранит задачи локально. Отдельный [Java API](https://github.com/ASimonyan1/studyflow-backend) при конфликте версий [откатывает и сами изменения, и записи в журнале](https://github.com/ASimonyan1/studyflow-backend/blob/main/src/test/java/dev/asimonyan/studyflow/ApiIntegrationTest.java#L74-L82). Синхронизации между проектами пока нет.
 - **[Ledger](https://github.com/ASimonyan1/ledger-cpp)** · Если деньги списались, а зачисление не прошло, [интеграционный тест](https://github.com/ASimonyan1/ledger-cpp/blob/main/tests/integration.py#L88-L103) проверяет оба баланса и повтор перевода с тем же ключом.
 - **[LeaseQueue](https://github.com/ASimonyan1/leasequeue-cpp)** · Если обработчик опоздал, задачу получает другой. [Старый токен](https://github.com/ASimonyan1/leasequeue-cpp/blob/main/tests/http_tests.py#L103-L124) уже не даёт подтвердить результат.
-
 - **[RepoScout](https://github.com/ASimonyan1/reposcout-android)** · В поиске по GitHub [запоздалый ответ](https://github.com/ASimonyan1/reposcout-android/blob/main/app/src/test/java/dev/asimonyan/reposcout/ScoutViewModelTest.kt#L33-L60) не перезапишет результаты нового запроса. При сбое сети приложение ищет нужную страницу в Room.
 
 ## Ещё проекты и инструменты
@@ -51,7 +51,8 @@
 | Область | Технологии в проектах |
 | --- | --- |
 | Веб | JavaScript, TypeScript, Vue 3, Vue Router, Vuex, React, HTML, CSS, SCSS, SVG, Vite |
-| API и базы данных | Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Hibernate, Flyway, PostgreSQL, SQL |
+| API | Go, Gin, Python, FastAPI, Java, Spring Boot |
+| Базы данных | SQL, PostgreSQL, Redis, pgx, SQLAlchemy, Alembic, Hibernate, Flyway |
 | Android | Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit |
 | iOS | Swift, SwiftUI, Objective-C, URLSession, NSOperationQueue, XCTest, XCUITest |
 | Системная разработка | C++17/20, STL, потоки, CMake, libpq |
