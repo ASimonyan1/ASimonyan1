@@ -1,4 +1,7 @@
-<img src="assets/studio.svg" width="100%" alt="Артём Симонян · Software Developer" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio-still.svg" />
+  <img src="assets/studio.svg" width="100%" alt="Артём Симонян · Software Developer" />
+</picture>
 
 <p align="center">
   <b>Открыт к работе</b>&nbsp; ·&nbsp; Москва<br />
