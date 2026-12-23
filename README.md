@@ -9,10 +9,11 @@
   <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
 </p>
 
-Делаю веб-приложения на **React и TypeScript**, пишу API на **Python и Java**. На **Kotlin** разрабатываю приложения для Android. На **C++** собрал очередь заданий и сервис переводов.
+Делаю веб-приложения на **React и TypeScript**, пишу API на **Python и Java**. На **Kotlin** разрабатываю приложения для Android. На **C++** собрал очередь заданий, сервис переводов и симулятор кинетической скульптуры.
 
 <p align="center">
   <a href="https://asimonyan1.github.io/cloudline/"><b>Демо&nbsp;Cloudline</b></a> &nbsp;
+  <a href="https://asimonyan1.github.io/iris/"><b>Iris&nbsp;в&nbsp;3D</b></a> &nbsp;
   <a href="https://github.com/ASimonyan1/seatline#попробовать-локально">Запуск&nbsp;Seatline</a> &nbsp;
   <a href="https://github.com/ASimonyan1/studyflow-android#приложение-в-работе">Android&nbsp;UI</a>
 </p>
@@ -24,19 +25,23 @@
   <a href="https://github.com/ASimonyan1/studyflow-backend"><img width="378" src="assets/project-studyflow-backend.svg" alt="StudyFlow API · Версии задач и аудит · Java · Spring Boot · Hibernate" /></a>
   <a href="https://github.com/ASimonyan1/ledger-cpp"><img width="378" src="assets/project-ledger-cpp.svg" alt="Ledger · Переводы между счетами · C++20 · PostgreSQL · libpq" /></a>
   <a href="https://github.com/ASimonyan1/leasequeue-cpp"><img width="378" src="assets/project-leasequeue-cpp.svg" alt="LeaseQueue · Очередь заданий · C++20 · Threads · CMake" /></a>
+  <a href="https://github.com/ASimonyan1/iris"><img width="378" src="assets/project-iris.svg" alt="Iris · Кинетический цветок · C++ · Arduino · WebAssembly" /></a>
+  <a href="https://github.com/ASimonyan1/reposcout-android"><img width="378" src="assets/project-reposcout-android.svg" alt="RepoScout · Поиск по GitHub · Kotlin · Retrofit · Room" /></a>
 </p>
 
 ## Как это работает
 
+- **[Iris](https://github.com/ASimonyan1/iris)** · В [3D-демо](https://asimonyan1.github.io/iris/) можно включить свою музыку. Подсветка реагирует на громкость сразу, а скорость раскрытия лепестков ограничивает [контроллер на C++](https://github.com/ASimonyan1/iris/blob/main/core/iris.hpp). В браузере он работает через WebAssembly.
 - **[Cloudline](https://github.com/ASimonyan1/cloudline)** · Если изменить название города до загрузки результатов, [компонент поиска](https://github.com/ASimonyan1/cloudline/blob/main/src/Search.tsx) отменяет старый запрос. [Графиком прогноза](https://asimonyan1.github.io/cloudline/#demo) можно управлять с клавиатуры.
 - **[Seatline](https://github.com/ASimonyan1/seatline)** · Двенадцать клиентов пытаются забронировать одно кресло. [Тест на PostgreSQL](https://github.com/ASimonyan1/seatline/blob/main/tests/test_holds.py#L100-L108) проверяет, что бронь получает только один.
 - **[StudyFlow](https://github.com/ASimonyan1/studyflow-android)** · [Android-приложение](https://github.com/ASimonyan1/studyflow-android#приложение-в-работе) хранит задачи локально. Отдельный [Java API](https://github.com/ASimonyan1/studyflow-backend) при конфликте версий [откатывает и сами изменения, и записи в журнале](https://github.com/ASimonyan1/studyflow-backend/blob/main/src/test/java/dev/asimonyan/studyflow/ApiIntegrationTest.java#L74-L82). Синхронизации между проектами пока нет.
 - **[Ledger](https://github.com/ASimonyan1/ledger-cpp)** · Если деньги списались, а зачисление не прошло, [интеграционный тест](https://github.com/ASimonyan1/ledger-cpp/blob/main/tests/integration.py#L88-L103) проверяет оба баланса и повтор перевода с тем же ключом.
 - **[LeaseQueue](https://github.com/ASimonyan1/leasequeue-cpp)** · Если обработчик опоздал, задачу получает другой. [Старый токен](https://github.com/ASimonyan1/leasequeue-cpp/blob/main/tests/http_tests.py#L103-L124) уже не даёт подтвердить результат.
 
+- **[RepoScout](https://github.com/ASimonyan1/reposcout-android)** · Поиск по GitHub на Kotlin, Retrofit и Room. [Проверка гонки ответов](https://github.com/ASimonyan1/reposcout-android/blob/main/app/src/test/java/dev/asimonyan/reposcout/ScoutViewModelTest.kt#L33-L60).
+
 ## Ещё проекты и инструменты
 
-**[RepoScout](https://github.com/ASimonyan1/reposcout-android)** · Поиск по GitHub на Kotlin, Retrofit и Room. [Проверка гонки ответов](https://github.com/ASimonyan1/reposcout-android/blob/main/app/src/test/java/dev/asimonyan/reposcout/ScoutViewModelTest.kt#L33-L60).<br />
 **[Algorithms Lab](https://github.com/ASimonyan1/algorithms-lab)** · Алгоритмы на C++17, [сравнение со STL и полным перебором](https://github.com/ASimonyan1/algorithms-lab/blob/main/tests/test_algolab.cpp#L72-L115).<br />
 **[Virtual Shell](https://github.com/ASimonyan1/configuration-management-shell)** · На Python реализована [виртуальная файловая система с проверкой CSV](https://github.com/ASimonyan1/configuration-management-shell/blob/main/src/vfs.py#L77-L123).
 
@@ -46,6 +51,7 @@
 | API и базы данных | Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Hibernate, Flyway, PostgreSQL, SQL |
 | Android | Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit |
 | Системная разработка | C++17/20, STL, потоки, CMake, libpq |
+| Моделирование | Arduino Uno, каналы DMX, WebAssembly, Three.js, Web Audio |
 | Тесты и сборка | Git, GitHub Actions, Docker Compose, Gradle, pytest, JUnit, Vitest, Playwright |
 
 <sub>РТУ МИРЭА · бакалавриат</sub>
