@@ -1,38 +1,48 @@
-<a href="https://github.com/ASimonyan1/seatline"><img src="assets/backend.svg" width="100%" alt="Артём Симонян • Backend Developer • Python и Java"></a>
+<img src="assets/studio.svg" width="100%" alt="Артём Симонян · Software Developer" />
 
 <p align="center">
-  <b>Открыт к работе и стажировкам</b> &nbsp; · &nbsp; Москва &nbsp; · &nbsp; РТУ МИРЭА, бакалавриат
-  <br>
-  <a href="https://t.me/arti_kx">Telegram @arti_kx</a> &nbsp; · &nbsp; <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
+  <b>Открыт к работе</b>&nbsp; ·&nbsp; Москва<br />
+  <a href="https://t.me/arti_kx">@arti_kx</a>&nbsp; ·&nbsp;
+  <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
 </p>
 
-Меня интересует, что происходит с данными, когда два человека одновременно меняют одну запись или клиент теряет ответ сервера. В учебных проектах воспроизвожу такие ситуации и проверяю поведение API интеграционными тестами.
+Делаю веб-приложения на **React и TypeScript**, пишу API на **Python и Java**. На **Kotlin** разрабатываю приложения для Android. На **C++** собрал очередь заданий и сервис переводов.
 
-## [Seatline](https://github.com/ASimonyan1/seatline) · Бронирование билетов
+<p align="center">
+  <a href="https://asimonyan1.github.io/cloudline/"><b>Демо&nbsp;Cloudline</b></a> &nbsp;
+  <a href="https://github.com/ASimonyan1/seatline#попробовать-локально">Запуск&nbsp;Seatline</a> &nbsp;
+  <a href="https://github.com/ASimonyan1/studyflow-android#приложение-в-работе">Android&nbsp;UI</a>
+</p>
 
-**Python · FastAPI · SQLAlchemy Async · PostgreSQL · Alembic · pytest · Docker Compose**
+<p align="center">
+  <a href="https://github.com/ASimonyan1/cloudline"><img width="378" src="assets/project-cloudline.svg" alt="Cloudline · Прогноз погоды · React · TypeScript · REST API" /></a>
+  <a href="https://github.com/ASimonyan1/seatline"><img width="378" src="assets/project-seatline.svg" alt="Seatline · Бронирование билетов · Python · FastAPI · PostgreSQL" /></a>
+  <a href="https://github.com/ASimonyan1/studyflow-android"><img width="378" src="assets/project-studyflow-android.svg" alt="StudyFlow · Планировщик задач · Kotlin · Compose · Room" /></a>
+  <a href="https://github.com/ASimonyan1/studyflow-backend"><img width="378" src="assets/project-studyflow-backend.svg" alt="StudyFlow API · Версии задач и аудит · Java · Spring Boot · Hibernate" /></a>
+  <a href="https://github.com/ASimonyan1/ledger-cpp"><img width="378" src="assets/project-ledger-cpp.svg" alt="Ledger · Переводы между счетами · C++20 · PostgreSQL · libpq" /></a>
+  <a href="https://github.com/ASimonyan1/leasequeue-cpp"><img width="378" src="assets/project-leasequeue-cpp.svg" alt="LeaseQueue · Очередь заданий · C++20 · Threads · CMake" /></a>
+</p>
 
-В демо можно переключаться между двумя зрителями и попробовать занять одно кресло. Бронь действует 90 секунд. Если часть группы уже занята, остальные места остаются свободными. Отдельный тест отправляет 12 одновременных запросов и проверяет, что выигрывает ровно один.
+## Как это работает
 
-<a href="https://github.com/ASimonyan1/seatline"><img width="100%" src="https://raw.githubusercontent.com/ASimonyan1/seatline/main/docs/seatline.png" alt="Seatline. Схема зала, переключатель зрителей и активная бронь двух мест"></a>
+- **[Cloudline](https://github.com/ASimonyan1/cloudline)** · Если изменить название города до загрузки результатов, [компонент поиска](https://github.com/ASimonyan1/cloudline/blob/main/src/Search.tsx) отменяет старый запрос. [Графиком прогноза](https://asimonyan1.github.io/cloudline/#demo) можно управлять с клавиатуры.
+- **[Seatline](https://github.com/ASimonyan1/seatline)** · Двенадцать клиентов пытаются забронировать одно кресло. [Тест на PostgreSQL](https://github.com/ASimonyan1/seatline/blob/main/tests/test_holds.py#L100-L108) проверяет, что бронь получает только один.
+- **[StudyFlow](https://github.com/ASimonyan1/studyflow-android)** · [Android-приложение](https://github.com/ASimonyan1/studyflow-android#приложение-в-работе) хранит задачи локально. Отдельный [Java API](https://github.com/ASimonyan1/studyflow-backend) при конфликте версий [откатывает и сами изменения, и записи в журнале](https://github.com/ASimonyan1/studyflow-backend/blob/main/src/test/java/dev/asimonyan/studyflow/ApiIntegrationTest.java#L74-L82). Синхронизации между проектами пока нет.
+- **[Ledger](https://github.com/ASimonyan1/ledger-cpp)** · Если деньги списались, а зачисление не прошло, [интеграционный тест](https://github.com/ASimonyan1/ledger-cpp/blob/main/tests/integration.py#L88-L103) проверяет оба баланса и повтор перевода с тем же ключом.
+- **[LeaseQueue](https://github.com/ASimonyan1/leasequeue-cpp)** · Если обработчик опоздал, задачу получает другой. [Старый токен](https://github.com/ASimonyan1/leasequeue-cpp/blob/main/tests/http_tests.py#L103-L124) уже не даёт подтвердить результат.
 
-[Как запустить](https://github.com/ASimonyan1/seatline#попробовать-локально) · [Код транзакций](https://github.com/ASimonyan1/seatline/blob/main/seatline/reservations.py) · [Тесты на конкуренцию](https://github.com/ASimonyan1/seatline/blob/main/tests/test_holds.py) · [CI](https://github.com/ASimonyan1/seatline/actions)
+## Ещё проекты и инструменты
 
-## [StudyFlow](https://github.com/ASimonyan1/studyflow-backend) · Планировщик учёбы
+**[RepoScout](https://github.com/ASimonyan1/reposcout-android)** · Поиск по GitHub на Kotlin, Retrofit и Room. [Проверка гонки ответов](https://github.com/ASimonyan1/reposcout-android/blob/main/app/src/test/java/dev/asimonyan/reposcout/ScoutViewModelTest.kt#L33-L60).<br />
+**[Algorithms Lab](https://github.com/ASimonyan1/algorithms-lab)** · Алгоритмы на C++17, [сравнение со STL и полным перебором](https://github.com/ASimonyan1/algorithms-lab/blob/main/tests/test_algolab.cpp#L72-L115).<br />
+**[Virtual Shell](https://github.com/ASimonyan1/configuration-management-shell)** · На Python реализована [виртуальная файловая система с проверкой CSV](https://github.com/ASimonyan1/configuration-management-shell/blob/main/src/vfs.py#L77-L123).
 
-**Java 21 · Spring Boot · Hibernate · PostgreSQL · Flyway · JUnit**
+| Область | Технологии в проектах |
+| --- | --- |
+| Веб | JavaScript, TypeScript, React, HTML, CSS, SVG, Vite |
+| API и базы данных | Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Hibernate, Flyway, PostgreSQL, SQL |
+| Android | Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit |
+| Системная разработка | C++17/20, STL, потоки, CMake, libpq |
+| Тесты и сборка | Git, GitHub Actions, Docker Compose, Gradle, pytest, JUnit, Vitest, Playwright |
 
-Что делать, если при пакетном обновлении одна задача уже изменена с другого устройства? Сервер проверяет версию каждой задачи и при конфликте откатывает весь пакет, включая журнал изменений. Повторный запрос после сетевого сбоя не создаёт дубликат.
-
-[REST API](https://github.com/ASimonyan1/studyflow-backend) · [Архитектурные решения](https://github.com/ASimonyan1/studyflow-backend/blob/main/docs/DECISIONS.md) · [CI](https://github.com/ASimonyan1/studyflow-backend/actions)
-
-Есть и [Android-версия](https://github.com/ASimonyan1/studyflow-android) на Kotlin, Jetpack Compose и Room. Сейчас она работает локально, без синхронизации с сервером.
-
-## Ещё несколько проектов
-
-| Проект | Что можно проверить | Стек |
-| --- | --- | --- |
-| [Ledger](https://github.com/ASimonyan1/ledger-cpp) | Переводы между счетами, конкурентные списания и откат при ошибке БД | C++20, PostgreSQL, libpq |
-| [LeaseQueue](https://github.com/ASimonyan1/leasequeue-cpp) | Повторная выдача задач и защита от устаревших результатов | C++20, Threads, CMake |
-| [RepoScout](https://github.com/ASimonyan1/reposcout-android) | Поиск по GitHub, отмена запросов и локальный кеш | Kotlin, Retrofit, Room |
-| [Algorithms Lab](https://github.com/ASimonyan1/algorithms-lab) | Сравнение алгоритмов со STL и полным перебором | C++17, ASan, UBSan |
+<sub>РТУ МИРЭА · бакалавриат</sub>
