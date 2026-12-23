@@ -45,6 +45,8 @@
 
 ## Ещё проекты и инструменты
 
+**[PartShelf](https://github.com/ASimonyan1/partshelf-php)** · Каталог велозапчастей на PHP и PDO. [Корзина](https://github.com/ASimonyan1/partshelf-php/blob/main/src/Cart.php) пересчитывает сумму при изменении цен и остатков. [Тесты на MySQL и SQLite](https://github.com/ASimonyan1/partshelf-php/actions/workflows/tests.yml) проверяют обе базы на одинаковых сценариях.
+
 **[PermitDesk](https://github.com/ASimonyan1/permitdesk-ios)** · Городские заявки на iOS. [Модуль на Objective-C](https://github.com/ASimonyan1/permitdesk-ios/blob/main/App/Import/PDImporter.m) проверяет JSON в фоновой очереди, а SwiftUI показывает список и закладки.<br />
 **[Algorithms Lab](https://github.com/ASimonyan1/algorithms-lab)** · Алгоритмы на C++17, [сравнение со STL и полным перебором](https://github.com/ASimonyan1/algorithms-lab/blob/main/tests/test_algolab.cpp#L72-L115).<br />
 **[Virtual Shell](https://github.com/ASimonyan1/configuration-management-shell)** · На Python реализована [виртуальная файловая система с проверкой CSV](https://github.com/ASimonyan1/configuration-management-shell/blob/main/src/vfs.py#L77-L123).
