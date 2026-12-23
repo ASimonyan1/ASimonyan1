@@ -9,9 +9,10 @@
   <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
 </p>
 
-Делаю веб-приложения на **React и TypeScript**, пишу API на **Python и Java**. Для Android использую **Kotlin**, для iOS изучаю **Swift и Objective-C**. На **C++** моделирую движение и работаю с многопоточностью.
+Делаю веб-приложения на **Vue и React**, пишу API на **Python и Java**. Для Android использую **Kotlin**, для iOS изучаю **Swift и Objective-C**. На **C++** моделирую движение и работаю с многопоточностью.
 
 <p align="center">
+  <a href="https://asimonyan1.github.io/pulseboard/"><b>Демо&nbsp;Pulseboard</b></a> &nbsp;
   <a href="https://asimonyan1.github.io/cloudline/"><b>Демо&nbsp;Cloudline</b></a> &nbsp;
   <a href="https://asimonyan1.github.io/iris/"><b>Iris&nbsp;в&nbsp;3D</b></a> &nbsp;
   <a href="https://github.com/ASimonyan1/seatline#попробовать-локально">Запуск&nbsp;Seatline</a> &nbsp;
@@ -31,6 +32,7 @@
 
 ## Как это работает
 
+- **[Pulseboard](https://github.com/ASimonyan1/pulseboard)** · В [демо на Vue](https://asimonyan1.github.io/pulseboard/#/rules) можно снизить дневные лимиты у рекламных кампаний с дорогими конверсиями. [Тест Playwright](https://github.com/ASimonyan1/pulseboard/blob/main/e2e/dashboard.spec.js) проверяет, что после перезагрузки страницы изменения можно отменить.
 - **[Iris](https://github.com/ASimonyan1/iris)** · В [3D-демо](https://asimonyan1.github.io/iris/) можно включить свою музыку. Подсветка реагирует на громкость сразу, а скорость раскрытия лепестков ограничивает [контроллер на C++](https://github.com/ASimonyan1/iris/blob/main/core/iris.hpp). В браузере он работает через WebAssembly.
 - **[Cloudline](https://github.com/ASimonyan1/cloudline)** · Если изменить название города до загрузки результатов, [компонент поиска](https://github.com/ASimonyan1/cloudline/blob/main/src/Search.tsx) отменяет старый запрос. [Графиком прогноза](https://asimonyan1.github.io/cloudline/#demo) можно управлять с клавиатуры.
 - **[Seatline](https://github.com/ASimonyan1/seatline)** · Двенадцать клиентов пытаются забронировать одно кресло. [Тест на PostgreSQL](https://github.com/ASimonyan1/seatline/blob/main/tests/test_holds.py#L100-L108) проверяет, что бронь получает только один.
@@ -48,7 +50,7 @@
 
 | Область | Технологии в проектах |
 | --- | --- |
-| Веб | JavaScript, TypeScript, React, HTML, CSS, SVG, Vite |
+| Веб | JavaScript, TypeScript, Vue 3, Vue Router, Vuex, React, HTML, CSS, SCSS, SVG, Vite |
 | API и базы данных | Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Hibernate, Flyway, PostgreSQL, SQL |
 | Android | Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit |
 | iOS | Swift, SwiftUI, Objective-C, URLSession, NSOperationQueue, XCTest, XCUITest |
