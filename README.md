@@ -9,7 +9,7 @@
   <a href="mailto:artemsimonan81@gmail.com">artemsimonan81@gmail.com</a>
 </p>
 
-Делаю веб-приложения на **React и TypeScript**, пишу API на **Python и Java**. На **Kotlin** разрабатываю приложения для Android. На **C++** собрал очередь заданий, сервис переводов и симулятор кинетической скульптуры.
+Делаю веб-приложения на **React и TypeScript**, пишу API на **Python и Java**. Для Android использую **Kotlin**, для iOS изучаю **Swift и Objective-C**. На **C++** моделирую движение и работаю с многопоточностью.
 
 <p align="center">
   <a href="https://asimonyan1.github.io/cloudline/"><b>Демо&nbsp;Cloudline</b></a> &nbsp;
@@ -38,10 +38,11 @@
 - **[Ledger](https://github.com/ASimonyan1/ledger-cpp)** · Если деньги списались, а зачисление не прошло, [интеграционный тест](https://github.com/ASimonyan1/ledger-cpp/blob/main/tests/integration.py#L88-L103) проверяет оба баланса и повтор перевода с тем же ключом.
 - **[LeaseQueue](https://github.com/ASimonyan1/leasequeue-cpp)** · Если обработчик опоздал, задачу получает другой. [Старый токен](https://github.com/ASimonyan1/leasequeue-cpp/blob/main/tests/http_tests.py#L103-L124) уже не даёт подтвердить результат.
 
-- **[RepoScout](https://github.com/ASimonyan1/reposcout-android)** · Поиск по GitHub на Kotlin, Retrofit и Room. [Проверка гонки ответов](https://github.com/ASimonyan1/reposcout-android/blob/main/app/src/test/java/dev/asimonyan/reposcout/ScoutViewModelTest.kt#L33-L60).
+- **[RepoScout](https://github.com/ASimonyan1/reposcout-android)** · В поиске по GitHub [запоздалый ответ](https://github.com/ASimonyan1/reposcout-android/blob/main/app/src/test/java/dev/asimonyan/reposcout/ScoutViewModelTest.kt#L33-L60) не перезапишет результаты нового запроса. При сбое сети приложение ищет нужную страницу в Room.
 
 ## Ещё проекты и инструменты
 
+**[PermitDesk](https://github.com/ASimonyan1/permitdesk-ios)** · Городские заявки на iOS. [Модуль на Objective-C](https://github.com/ASimonyan1/permitdesk-ios/blob/main/App/Import/PDImporter.m) проверяет JSON в фоновой очереди, а SwiftUI показывает список и закладки.<br />
 **[Algorithms Lab](https://github.com/ASimonyan1/algorithms-lab)** · Алгоритмы на C++17, [сравнение со STL и полным перебором](https://github.com/ASimonyan1/algorithms-lab/blob/main/tests/test_algolab.cpp#L72-L115).<br />
 **[Virtual Shell](https://github.com/ASimonyan1/configuration-management-shell)** · На Python реализована [виртуальная файловая система с проверкой CSV](https://github.com/ASimonyan1/configuration-management-shell/blob/main/src/vfs.py#L77-L123).
 
@@ -50,6 +51,7 @@
 | Веб | JavaScript, TypeScript, React, HTML, CSS, SVG, Vite |
 | API и базы данных | Python, FastAPI, SQLAlchemy, Alembic, Java, Spring Boot, Hibernate, Flyway, PostgreSQL, SQL |
 | Android | Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit |
+| iOS | Swift, SwiftUI, Objective-C, URLSession, NSOperationQueue, XCTest, XCUITest |
 | Системная разработка | C++17/20, STL, потоки, CMake, libpq |
 | Моделирование | Arduino Uno, каналы DMX, WebAssembly, Three.js, Web Audio |
 | Тесты и сборка | Git, GitHub Actions, Docker Compose, Gradle, pytest, JUnit, Vitest, Playwright |
